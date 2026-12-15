@@ -1,0 +1,104 @@
+body{
+background-color: rgba(110, 110, 110, 0.726);
+padding: 0;
+margin: 0;
+}
+
+table{
+width: 80%;
+border-collapse: collapse;
+border: 1px solid darkred
+}
+
+th{
+background: rgb(78, 78, 78);
+color: aliceblue;
+text-align: center;
+border: 1px solid darkred;
+}
+    
+td{
+text-align: center;
+border: 1px solid darkred;
+background-color: aliceblue;
+}
+
+button{
+background-color: gray;
+color: aliceblue;
+border: 2.3px solid darkred;
+border-radius: 13px;
+height: 20%;
+width: 40%;
+margin-right: 15px;
+}
+    
+form{
+border: 5px solid darkred; 
+border-radius: 40px;
+width: 150%;
+height: 400px;
+padding-left: 50px ;
+padding-bottom: 10px;
+background: gray;
+right: 0;
+
+}
+    
+h1{
+color:darkred;
+font-style:italic;
+padding-left: 10px;
+}
+    
+nav{
+background: black;
+height: 40px;
+width: 100%;
+padding: 15px;
+border-bottom: solid darkred;
+}
+    
+a{
+color: darkred;
+}
+    
+header{
+padding: 0;
+margin: 0;
+}
+    
+main{
+padding-left: 15px;
+}
+    
+footer{
+height: 20px;
+border-top: 7px solid darkred;
+position: fixed;
+bottom: 0;
+left: 0;
+width: 100%;
+background: #000000;
+color: white;
+text-align: center;
+padding: 10px;
+}
+
+input{
+border: 2px solid darkred;
+border-radius: 10px;
+width: 90%;
+height: 10%;
+}
+
+aside{
+padding-left: 100px;
+}
+
+section{
+display: flex;
+justify-content: center;
+align-items: center;
+padding-top: 15%;
+}
